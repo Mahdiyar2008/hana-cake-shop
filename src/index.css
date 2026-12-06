@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cream: #F4EDEA;
+  --color-peach: #F4D1AE;
+  --color-primary: #06BCC1;
+  --color-mist: #C5D8D1;
+  --color-navy: #12263A;
+  --font-sans: "Vazirmatn", sans-serif;
+}
