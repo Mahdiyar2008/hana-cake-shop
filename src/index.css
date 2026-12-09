@@ -1,10 +1,28 @@
 @import "tailwindcss";
-
+@font-face {
+  font-family: Vazir-Medium;
+  src: url(assets/font/VAZIR/Vazirmatn-Medium.woff2);
+}
+@font-face {
+  font-family: Vazir-Bold;
+  src: url(assets/font/VAZIR/Vazirmatn-Bold.woff2);
+}
+@font-face {
+  font-family: Estedad-Medium;
+  src: url(assets/font/ESTEDAD/Estedad-Medium.woff2);
+}
 @theme {
-  --color-cream: #F4EDEA;
+  --color-cream: #f5ebe0;
   --color-peach: #F4D1AE;
   --color-primary: #06BCC1;
   --color-mist: #C5D8D1;
   --color-navy: #12263A;
   --font-sans: "Vazirmatn", sans-serif;
+  --color-mid: #f6dfd8;
+  --color-end: #f6e5d9;
+  --color-text: #45352e;
+  --color-text-big: #2a1913;
+}
+:root{
+  font-family: Estedad-Medium;
 }
