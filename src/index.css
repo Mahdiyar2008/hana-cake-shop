@@ -22,6 +22,9 @@
   --color-end: #f6e5d9;
   --color-text: #45352e;
   --color-text-big: #2a1913;
+  --color-hover-button-caramel: #E07A52 ;
+  --color-hover-button-chocolate:#6E3E1E;
+  --color-hover-button-strawberry:#e0526a;
 }
 :root{
   font-family: Estedad-Medium;
